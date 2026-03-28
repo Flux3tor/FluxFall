@@ -1,0 +1,14 @@
+name: FluxFall
+version: '${version}'
+main: io.github.fluxFall.FluxFall
+api-version: '1.21'
+authors: [ Flux3tor ]
+description: The floor turns to lava. Last one standing wins.
+
+commands:
+  ff:
+    description: FluxFall command
+    usage: /ff <start|stop>
+  fluxfall:
+    description: FluxFall command
+    usage: /fluxfall <start|stop>
